@@ -1,1 +1,2 @@
 * [[CER calculation]]
+* [[WER calculation]]
