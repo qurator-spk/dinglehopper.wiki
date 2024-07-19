@@ -1,4 +1,6 @@
-Note: Windows is almost untested, you're basically on your own. But this seems to work as of 2024-04:
+Note: We *recommend* using a Linux system, e.g. WSL or a VM. 
+
+Windows is almost untested, you're basically on your own. But this seems to work as of 2024-04:
 
 - Install Python from Microsoft store (tested: 3.11 and 3.12)
 - In a PowerShell: 
